@@ -71,13 +71,15 @@ Run from the repository root:
 bash run_all.sh
 ```
 
-The script checks dataset pairing and dimensions and prints the recorded training command. It does **not** claim to regenerate the full submitted result table by itself. Full regeneration requires the separately obtained dataset, checkpoint, and YOLO weights, and must be tested on a fresh clone before claiming complete reproducibility.
+The script runs the dataset integrity gate, retrains UDARNet with the recorded 10-epoch configuration, computes paired PSNR/SSIM, and runs detector-consistency evaluation. It writes a combined execution log to `outputs/logs/run_all.log` and result tables under `outputs/`. The script requires the dataset in the specified folder layout; Ultralytics downloads `yolo11n.pt` if it is not already present. Re-running can produce small numerical differences due to hardware and library versions. A fresh-clone run was not performed as part of this submission, so fresh-clone reproducibility is not claimed.
 
 Recorded training command:
 
 ```bash
 python -m src.training.train_udar --epochs 10 --batch-size 2 --size 128 --lr 0.0001 --device auto
 ```
+
+The paired PSNR/SSIM evaluator uses 256×256 resized test images, matching the recorded evaluation script. The browser demo uses the 128×128 inference path to reproduce the stronger droplet-suppression behavior observed in the visual check; that setting also produces visible blur and should not be confused with the 256×256 reported pixel-metric evaluation.
 
 ## Changes from the proposal
 The final implementation is narrower than the proposal. The Raindrop paired dataset, classical V1/V2 baselines, compact UDARNet, PSNR/SSIM, and YOLO-derived consistency results were completed. The planned Raindrop Clarity day/night severity grid, severity transplantation, full Attentive GAN reproduction, multi-detector controls, hallucination-rate analysis, full UDARNet component ablation, and latency/cost study were not completed.
