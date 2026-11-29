@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<rect width="900" height="480" fill="#fff"/><text x="450" y="34" font-family="Arial" font-size="23" font-weight="bold" text-anchor="middle">Detector consistency: classical methods vs rainy baseline</text>
+<text x="450" y="60" font-family="Arial" font-size="13" text-anchor="middle" fill="#555">YOLO detections on clean frames are pseudo-reference labels (N=307 images)</text>
+<line x1="120" y1="390" x2="825" y2="390" stroke="#333"/><line x1="120" y1="100" x2="120" y2="390" stroke="#333"/>
+<g stroke="#ddd"><line x1="120" y1="332" x2="825" y2="332"/><line x1="120" y1="274" x2="825" y2="274"/><line x1="120" y1="216" x2="825" y2="216"/><line x1="120" y1="158" x2="825" y2="158"/><line x1="120" y1="100" x2="825" y2="100"/></g>
+<g font-family="Arial" font-size="12" fill="#333" text-anchor="end"><text x="110" y="394">0.0</text><text x="110" y="336">0.2</text><text x="110" y="278">0.4</text><text x="110" y="220">0.6</text><text x="110" y="162">0.8</text><text x="110" y="104">1.0</text></g>
+<g fill="#237b92"><rect x="160" y="175.6" width="70" height="214.4"/><rect x="290" y="212.2" width="70" height="177.8"/><rect x="420" y="216.5" width="70" height="173.5"/><rect x="550" y="218.4" width="70" height="171.6"/><rect x="680" y="219.5" width="70" height="170.5"/></g>
+<g font-family="Arial" font-size="13" fill="#111" text-anchor="middle"><text x="195" y="167">0.7409</text><text x="325" y="204">0.6142</text><text x="455" y="208">0.6010</text><text x="585" y="210">0.5919</text><text x="715" y="211">0.5878</text></g>
+<g font-family="Arial" font-size="12" fill="#222" text-anchor="middle"><text x="195" y="414">Rainy</text><text x="325" y="414">V1 Telea</text><text x="455" y="414">V2 NS</text><text x="585" y="414">V2 Telea</text><text x="715" y="414">V1 NS</text></g>
+<text x="450" y="454" font-family="Arial" font-size="12" text-anchor="middle" fill="#666">All tested classical inpainting variants scored below the unprocessed rainy input.</text>
+</svg>
