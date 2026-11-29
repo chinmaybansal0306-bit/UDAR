@@ -1,0 +1,6 @@
+method,images,reference_detections,predicted_detections,matched_detections,micro_precision,micro_recall,micro_f1,mean_image_f1,mean_matched_iou,mean_confidence
+Rainy_Baseline,307,401,371,286,0.7709,0.7132,0.7409,0.3799,0.4226,0.3161
+V1_NS,307,401,368,226,0.6141,0.5636,0.5878,0.2999,0.3409,0.2932
+V1_Telea,307,401,361,234,0.6482,0.5835,0.6142,0.3165,0.3535,0.2964
+V2_NS,307,401,361,229,0.6343,0.5711,0.601,0.3111,0.359,0.2954
+V2_Telea,307,401,366,227,0.6202,0.5661,0.5919,0.3132,0.3577,0.2976
