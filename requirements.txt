@@ -1,0 +1,12 @@
+numpy
+opencv-python
+pillow
+matplotlib
+pandas
+scikit-image
+ultralytics
+fastapi
+uvicorn[standard]
+python-multipart
+# Install PyTorch separately for the target platform.
+# Intel Arc users need a compatible PyTorch XPU build.
